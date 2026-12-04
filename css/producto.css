@@ -81,17 +81,20 @@ body{
     gap: 1rem;
 }
 
-.Actions-blue{
+.Header-cart{
    background-color: #092CF2;
    color: #f2f2f2;
    border-radius: 5px;
    padding: 0.625rem;
+   text-transform: uppercase;
 }
-.Actions-white{
+.Header-account{
+    background-color: #353432;
     border: 1px solid #8f867e;
     color: #f2f2f2;
     border-radius: 5px;
     padding: 0.625rem;
+    text-transform: uppercase;
 }
 
 
@@ -190,7 +193,7 @@ body{
     color: #f2f2f2;
     border: 1px solid #9c9a99;
     border-radius: 2px;
-    background-color: #8f867e;
+    background-color: #353432;
     padding: 5px;
 }
 
