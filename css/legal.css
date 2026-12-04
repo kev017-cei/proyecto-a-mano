@@ -267,8 +267,9 @@ main{
     gap: 20px;
 }
 @media (max-width: 480px){
+    .Up-grid{
     grid-template-columns: repeat(1 , 1fr);
-}
+}}
 
 .Up-block{
     display: flex;

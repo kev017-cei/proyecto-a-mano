@@ -240,7 +240,7 @@ body{
     gap: 1.25rem;
 }
 @media (max-width: 480px){
-    Tracklist-container{
+    .Tracklist-container{
         grid-template-columns: 1fr;
     }
 }
