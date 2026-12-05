@@ -176,7 +176,7 @@ body{
 }
 
 .Filters{
-    height: 60%;
+    height: fit-content;
     background-color: #353432;
     border-radius: .5rem;
     padding: .9375rem;
@@ -221,7 +221,7 @@ body{
     color: #9c9a99;
 }
 
-.Format{
+.Filters-format{
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
