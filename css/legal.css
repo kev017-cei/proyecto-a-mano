@@ -114,11 +114,6 @@ main{
     justify-content: space-between;
     align-items: center;
 }
-@media (max-width:768px){
-    .Header-ul{
-        display: none;
-    }
-}
 
 .Header-a{
     color: #f2f2f2
@@ -128,10 +123,37 @@ main{
     display: none;
 }
 @media (max-width: 768px){
+    .Header-top{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 1.25rem;
+        gap: .9375rem;
+    }
+    .Header-search{
+        width: 100%;
+        display: flex;
+    }
+    .Header-actions{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        gap: .9375rem;
+    }
+    .Header-ul{
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: .625rem;
+    }
+    .Header-ul.isActive{
+        display: flex;
+    }
     .Header-hamburguesa{
         display: block;
         color: #f2f2f2;
-        margin-left: auto;
+        margin: auto;
+        cursor: pointer;
        
     }
 }
