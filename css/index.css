@@ -185,7 +185,8 @@ body{
         color: #f2f2f2;
         margin: auto;
         cursor: pointer;
-       
+        background: transparent;
+        font-size: 1.25rem; 
     }
 }
 

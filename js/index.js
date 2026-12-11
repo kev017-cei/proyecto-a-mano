@@ -6,4 +6,6 @@ console.log(headerUl)
 
 headerHamburguesa.addEventListener(`click`, ()=>{
     headerUl.classList.toggle(`isActive`)
+    const isOpen = headerUl.classList.contains(`isActive`)
+    headerHamburguesa.setAttribute(`aria-expanded`, isOpen)
 })
