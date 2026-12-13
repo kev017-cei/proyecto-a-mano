@@ -183,11 +183,17 @@ main{
         justify-content: space-between;
         gap: .9375rem;
     }
+    .Header-nav{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
     .Header-ul{
         display: none;
         flex-direction: column;
         width: 100%;
         gap: .625rem;
+        margin-top: .625rem;
     }
     .Header-ul.isActive{
         display: flex;
