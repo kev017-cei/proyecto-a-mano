@@ -9,3 +9,25 @@ headerHamburguesa.addEventListener(`click`, ()=>{
     const isOpen = headerUl.classList.contains(`isActive`)
     headerHamburguesa.setAttribute(`aria-expanded`, isOpen)
 })
+
+
+const images = document.querySelectorAll(`.Article-img, .Second-img`)
+const lightbox = document.querySelector(`.Lightbox`)
+const lightboxButton = document.querySelector(`.Lightbox-button`)
+const lightboxImage = document.querySelector(`.Lightbox-img`)
+
+console.log(images)
+console.log(lightbox)
+console.log(lightboxButton)
+console.log(lightboxImage)
+
+images.forEach(( _ , index )=>{
+    images[index].addEventListener(`click`, ()=>{
+        lightbox.classList.add(`isVisible`)
+        lightboxImage.src = images[index].src
+    })
+})
+
+lightboxButton.addEventListener(`click` , ()=>{
+    lightbox.classList.remove(`isVisible`)
+})
