@@ -2,6 +2,16 @@
     font-size: 100%;
     font-family: system-ui;
     scroll-behavior: smooth;
+
+    --fondo: #121110;
+    --fondo-secundario: #282726;
+    --fondo-discos: #353432;
+    --texto: #f2f2f2;
+    --texto-secundario: #9c9a99;
+    --color-azul: #092CF2;
+    --azul-hover: #7e90f6;
+    --lineas-separacion: #8f867e;
+    --recuadro: #332f2c;
 }
 *{
     margin: 0;
@@ -28,15 +38,15 @@ body{
     font-family: 'Roboto', sans-serif;
 }
 main{
-    background-color: #121110;
+    background-color: var(--fondo);
 }
 
 .Header{
     width: 100%;
     min-height: 6.25rem;
-    background-color: #121110;
+    background-color: var(--fondo);
     padding: 1.5625rem;
-    border-bottom: 1px solid #8f867e;
+    border-bottom: 1px solid var(--lineas-separacion);
     text-transform: uppercase;
 }
 
@@ -60,11 +70,11 @@ main{
 .Header-h1{
     font-size: 1.5625rem;
     font-weight: 900;
-    color: #f2f2f2;
+    color: var(--texto);
 }
 
 .Header-span{
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Header-search{
@@ -88,8 +98,8 @@ main{
 .Header-button{
     padding: .3125rem;
     border-radius: 1.875rem;
-    background-color: #092CF2;
-    color: #f2f2f2;
+    background-color: var(--color-azul);
+    color: var(--texto);
     font-size: 1rem;
     cursor: pointer;
 }
@@ -101,31 +111,31 @@ main{
 }
 
 .Header-cart{
-   background-color: #092CF2;
-   color: #f2f2f2;
+   background-color: var(--color-azul);
+   color: var(--texto);
    border-radius: .3125rem;
    padding: 0.625rem;
    text-transform: uppercase;
    cursor: pointer;
 }
 .Header-cart:hover{
-    background-color: #7e90f6;
-    color:#121110;
+    background-color: var(--azul-hover);
+    color:var(--fondo);
     transition: all 0.5s ease;
 }
 
 .Header-account{
-    background-color: #353432;
-    border: 1px solid #8f867e;
-    color: #f2f2f2;
+    background-color: var(--fondo-discos);
+    border: 1px solid var(--lineas-separacion);
+    color: var(--texto);
     border-radius: .3125rem;
     padding: 0.625rem;
     text-transform: uppercase;
     cursor: pointer;
 }
 .Header-account:hover{
-    background-color: #7e90f6;
-    color:#121110;
+    background-color: var(--azul-hover);
+    color:var(--fondo);
     transition: all 0.5s ease;
 }
 
@@ -144,15 +154,15 @@ main{
 }
 
 .Header-a{
-    color: #f2f2f2
+    color: var(--texto);
 }
 .Header-a:hover{
-    border-bottom: 2px solid #092CF2;
+    border-bottom: 2px solid var(--color-azul);
     padding-bottom: .3125rem;  
 }
 
 .Header-hamburguesa{
-    color: #f2f2f2;
+    color: var(--texto);
     display: none;
 }
 @media (max-width: 768px){
@@ -184,7 +194,7 @@ main{
     }
     .Header-hamburguesa{
         display: block;
-        color: #f2f2f2;
+        color: var(--texto);
         margin: auto;
         cursor: pointer;
         background: transparent;
@@ -209,15 +219,15 @@ main{
 .Section-intro{
     width: 100%;
     min-height: 6.25rem;
-    background-color: #242424;
-    border-bottom: 1px solid #8f867e;
+    background-color: var(--fondo-secundario);
+    border-bottom: 1px solid var(--lineas-separacion);
     padding: 1.5625rem;
     margin-bottom: 1.5625rem;
 }
 
 .Intro-h2{
     width: 100%;
-    color: #f2f2f2;
+    color: var(--texto);
     font-size: 1.5625rem;
     font-weight: 900;
     text-transform: uppercase;
@@ -228,14 +238,14 @@ main{
     font-size: 1.125rem;
     font-weight: 400;
     line-height: 1.5;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Panel{
     width: 100%;
-    background-color: #242424;
+    background-color: var(--fondo-secundario);
     padding: 1.5625rem;
-    border: 2px solid #9c9a99;
+    border: 2px solid var(--texto-secundario);
     min-height: 70vh;
 }
 
@@ -245,20 +255,20 @@ main{
     justify-content: space-between;
     align-items: center;
     margin-bottom: .625rem;
-    border-bottom: 2px solid #9c9a99;
+    border-bottom: 2px solid var(--texto-secundario);
 }
 
 .Panel-h3{
     font-size: 1.125rem;
     font-weight: 600;
-    color: #f2f2f2;
+    color: var(--texto);
 }
 
 .Panel-span{
     font-size: .875rem;
     font-weight: 600;
     text-transform: uppercase;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Panel-grupo{
@@ -272,12 +282,12 @@ main{
     font-size: .75rem;
     font-weight: 600;
     text-transform: uppercase;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Panel-button{
-    background-color: #092CF2;
-    color: #f2f2f2;
+    background-color: var(--color-azul);
+    color: var(--texto);
     padding: .75rem;
     border-radius: .5rem;
     margin-top: .9375rem;
@@ -286,8 +296,8 @@ main{
     cursor: pointer;
 }
 .Panel-button:hover{
-    background-color: #7e90f6;
-    color:#121110;
+    background-color: var(--azul-hover);
+    color:var(--fondo);
     transition: all 0.5s ease;
 }
 
@@ -299,9 +309,9 @@ main{
 
 .Panel-up{
     width: 100%;
-    background-color: #242424;
+    background-color: var(--fondo-secundario);
     padding: 1.5625rem;
-    border: 2px solid #9c9a99;
+    border: 2px solid var(--texto-secundario);
 }
 
 .Up-intro{
@@ -310,20 +320,20 @@ main{
     justify-content: space-between;
     align-items: center;
     margin-bottom: .625rem;
-    border-bottom: 2px solid #9c9a99;
+    border-bottom: 2px solid var(--texto-secundario);
 }
 
 .Up-h3{
     font-size: 1.125rem;
     font-weight: 600;
-    color: #f2f2f2;
+    color: var(--texto);
 }
 
 .Up-span{
     font-size: .875rem;
     font-weight: 600;
     text-transform: uppercase;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Up-grid{
@@ -339,7 +349,7 @@ main{
 .Up-block{
     display: flex;
     flex-flow: column wrap;
-    border-left: 2px solid #9c9a99;
+    border-left: 2px solid var(--texto-secundario);
     padding: .625rem;
     gap: .625rem;
     }
@@ -347,22 +357,22 @@ main{
 .Up-h4{
     font-size: .875rem;
     font-weight: 400;
-    color: #f2f2f2;
+    color: var(--texto);
     text-transform: uppercase;
 }
 
 .Up-p{
     font-size: .875rem;
     font-weight: 400;
-    color: #9c9a99;
+    color: var(--texto-secundario);
     line-height: 1.5;
 }
 
 .Panel-down{
     width: 100%;
-    background-color: #242424;
+    background-color: var(--fondo-secundario);
     padding: 1.5625rem;
-    border: 2px solid #9c9a99;
+    border: 2px solid var(--texto-secundario);
 }
 
 .Down-intro{
@@ -378,44 +388,45 @@ main{
 .Down-h3{
     font-size: 1.125rem;
     font-weight: 600;
-    color: #f2f2f2;
+    color: var(--texto);
+    border-bottom: 2px solid var(--texto-secundario);
 }
 
 .Down-text{
     font-size: .875rem;
     font-weight: 600;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Down-block{
-    background-color: #332f2c;
+    background-color: var(--recuadro);
     display: flex;
     flex-flow: column nowrap;
     padding: 1.25rem;
-    border: 2px solid #9c9a99;
+    border: 2px solid var(--texto-secundario);
     border-radius: .625rem;
     margin-bottom: .625rem;
 .Down-p{
     font-size: .875rem;
     font-weight: 400;
-    color: #9c9a99;
+    color: var(--texto-secundario);
     line-height: 1.8;
 }
 .Down-span{
-    color: #f2f2f2;
+    color: var(--texto);
 }
 }
 
 .Down-p{
     font-size: .875rem;
     font-weight: 400;
-    color: #9c9a99;
+    color: var(--texto-secundario);
     line-height: 1.5;
 }
 
 .Footer{
     width: 100%;
-    background-color: #121110;
+    background-color: var(--fondo);
     padding: 1.5625rem;
 }
 
@@ -424,7 +435,7 @@ main{
     grid-template-columns: repeat(4 , 1fr);
     gap: 1.875rem;
     padding: 1.25rem;
-    border-bottom: 1px solid #9c9a99;
+    border-bottom: 1px solid var(--texto-secundario);
 
     @media (max-width: 768px){
         grid-template-columns: repeat(2 , 1fr);
@@ -443,39 +454,39 @@ main{
 .Footer-h3{
     font-size: 1.5625rem;
     font-weight: 500;
-    color: #f2f2f2;
+    color: var(--texto);
     text-transform: uppercase;
 }
 
 .Footer-p{
     font-size: .75rem;
     line-height: 1.7;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 
 }
 
 .Footer-h4{
     font-size: 1.25rem;
     font-weight: 500;
-    color: #f2f2f2;
+    color: var(--texto);
     text-transform: uppercase;
-    border-bottom: 1px solid #9c9a99;
+    border-bottom: 1px solid var(--texto-secundario);
 }
 
 .Footer-a{
     font-size: .875rem;
     font-weight: 500;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Footer-mail{
     font-size: .875rem;
     font-weight: 500;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Footer-span{
-    color: #f2f2f2;
+    color: var(--texto);
 }
 
 .Footer-bottom{
@@ -488,7 +499,7 @@ main{
 }
 
 .Bottom-span{
-    color: #9c9a99;
+    color: var(--texto-secundario);
     font-size: .875rem;
     text-transform: uppercase;
     letter-spacing: 1px;

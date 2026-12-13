@@ -2,6 +2,15 @@
     font-size: 100%;
     font-family: system-ui;
     scroll-behavior: smooth;
+
+    --fondo: #121110;
+    --fondo-secundario: #282726;
+    --fondo-discos: #353432;
+    --texto: #f2f2f2;
+    --texto-secundario: #9c9a99;
+    --color-azul: #092CF2;
+    --azul-hover: #7e90f6;
+    --lineas-separacion: #8f867e;
 }
 *{
     margin: 0;
@@ -31,9 +40,9 @@ body{
 .Header{
     width: 100%;
     min-height: 6.25rem;
-    background-color: #121110;
+    background-color: var(--fondo);
     padding: 1.5625rem;
-    border-bottom: 1px solid #8f867e;
+    border-bottom: 1px solid var(--lineas-separacion);
     text-transform: uppercase;
     
 }
@@ -58,11 +67,11 @@ body{
 .Header-h1{
     font-size: 1.5625rem;
     font-weight: 900;
-    color: #f2f2f2;
+    color: var(--texto);
 }
 
 .Header-span{
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Header-search{
@@ -86,8 +95,8 @@ body{
 .Header-button{
     padding: .3125rem;
     border-radius: 1.875rem;
-    background-color: #092CF2;
-    color: #f2f2f2;
+    background-color: var(--color-azul);
+    color: var(--texto);
     font-size: 1rem;
     cursor: pointer;
 }
@@ -99,31 +108,31 @@ body{
 }
 
 .Header-cart{
-   background-color: #092CF2;
-   color: #f2f2f2;
+   background-color: var(--color-azul);
+   color: var(--texto);
    border-radius: .3125rem;
    padding: 0.625rem;
    text-transform: uppercase;
    cursor: pointer;
 }
 .Header-cart:hover{
-    background-color: #7e90f6;
-    color:#121110;
+    background-color: var(--azul-hover);
+    color:var(--fondo);
     transition: all 0.5s ease;
 }
 
 .Header-account{
-    background-color: #353432;
-    border: 1px solid #8f867e;
-    color: #f2f2f2;
+    background-color: var(--fondo-discos);
+    border: 1px solid var(--lineas-separacion);
+    color: var(--texto);
     border-radius: .3125rem;
     padding: 0.625rem;
     text-transform: uppercase;
     cursor: pointer;
 }
 .Header-account:hover{
-    background-color: #7e90f6;
-    color:#121110;
+    background-color: var(--azul-hover);
+    color:var(--fondo);
     transition: all 0.5s ease;
 }
 
@@ -142,15 +151,15 @@ body{
 }
 
 .Header-a{
-    color: #f2f2f2
+    color: var(--texto);
 }
 .Header-a:hover{
-    border-bottom: 2px solid #092CF2;
+    border-bottom: 2px solid var(--color-azul);
     padding-bottom: .3125rem;  
 }
 
 .Header-hamburguesa{
-    color: #f2f2f2;
+    color: var(--texto);
     display: none;
 }
 @media (max-width: 768px){
@@ -182,7 +191,7 @@ body{
     }
     .Header-hamburguesa{
         display: block;
-        color: #f2f2f2;
+        color: var(--texto);
         margin: auto;
         cursor: pointer;
         background: transparent;
@@ -192,18 +201,18 @@ body{
 
 .Main-h2{
     width: 100%;
-    color: #f2f2f2;
+    color: var(--texto);
     font-weight: 900;
     font-size: 1.875rem;
     text-transform: uppercase;
     padding: 1.5625rem;
-    background-color: #121110;
+    background-color: var(--fondo);
 }
 
 .Container{
     width: 100%;
     min-height: 100vh;
-    background-color: #121110;
+    background-color: var(--fondo);
     padding: 1.5625rem;
 
     display: grid;
@@ -217,7 +226,7 @@ body{
 
 .Filters{
     height: fit-content;
-    background-color: #353432;
+    background-color: var(--fondo-discos);
     border-radius: .5rem;
     padding: .9375rem;
 }
@@ -227,38 +236,38 @@ body{
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #9c9a99;
+    border-bottom: 1px solid var(--texto-secundario);
     margin-bottom: .9375rem;
 }
 
 .Filters-h3{
     font-size: 1rem;
     font-weight: 500;
-    color: #f2f2f2;
+    color: var(--texto);
     text-transform: uppercase;
 }
 
 .Filters-a{
     font-size: .875rem;
     font-weight: 200;
-    color: #9c9a99;
+    color: var(--texto-secundario);
     text-decoration: underline;
 }
 
 .Filters-section{
-    border-bottom: 1px solid #9c9a99;
+    border-bottom: 1px solid var(--texto-secundario);
     margin-bottom: .9375rem;
 }
 .Filters-h4{
     font-size: .875rem;
     font-weight: 500;
-    color: #9c9a99;
+    color: var(--texto-secundario);
     text-transform: uppercase;
     margin-bottom: .625rem;
 }
 .Filters-ul{
     line-height: 1.5rem;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Filters-format{
@@ -270,35 +279,35 @@ body{
 }
 .Filters-button{
     font-size: .875rem;
-    background-color: #092CF2;
-    color: #f2f2f2;
-    border: 1px solid #092CF2;
+    background-color: var(--color-azul);
+    color: var(--texto);
+    border: 1px solid var(--color-azul);
     border-radius: .5rem;
     padding: .75rem;
     margin: .3125rem;
     cursor: pointer;
 }
 .Filters-button:hover{
-    background-color: #7e90f6;
-    color:#121110;
+    background-color: var(--azul-hover);
+    color:var(--fondo);
     transition: all 0.5s ease;
 }
 
 .Filters-apply{
     width: 100%;
     font-size: .875rem;
-    background-color: #092CF2;
-    color: #f2f2f2;
+    background-color: var(--color-azul);
+    color: var(--texto);
     text-transform: uppercase;
-    border: 1px solid #092CF2;
+    border: 1px solid var(--color-azul);
     border-radius: 0.5rem;
     padding: .75rem;
     margin: .9375rem 0;
     cursor: pointer;
 }
 .Filters-apply:hover{
-    background-color: #7e90f6;
-    color:#121110;
+    background-color: var(--azul-hover);
+    color:var(--fondo);
     transition: all 0.5s ease;
 }
 
@@ -320,25 +329,25 @@ body{
     flex-flow: column wrap;
     padding: .9375rem;
     border-radius: .5rem;
-    background-color: #353432;
+    background-color: var(--fondo-discos);
 }
 
 .Article-h3{
     font-size: 1.5625rem;
     font-weight: 500;
-    color: #f2f2f2;
+    color: var(--texto);
     text-transform: uppercase;
 }
 
 .Article-p{
     font-size: 1.125rem;
-    color: #e1dbd6;
+    color: var(--texto);
     font-weight: 300;
 }
 
 .Article-sello{
     font-size: .875rem;
-    color: #9c9a99;
+    color: var(--texto-secundario);
     text-transform: uppercase;
 }
 
@@ -350,8 +359,8 @@ body{
 
 .Article-span{
     font-size: .875rem;
-    color: #9c9a99;
-    border: 1px solid #8f867e;
+    color: var(--texto-secundario);
+    border: 1px solid var(--lineas-separacion);
     border-radius: .5rem;
     padding: .3125rem;
     margin: .625rem 0;
@@ -368,25 +377,25 @@ body{
 .Article-price{
     font-size: 1.125rem;
     font-weight: 800;
-    color: #f2f2f2
+    color: var(--texto);
 }
 
 .Article-button{
-    background-color: #092CF2;
-    color: #f2f2f2;
+    background-color: var(--color-azul);
+    color: var(--texto);
     padding: .75rem;
     border-radius: .5rem;
     cursor: pointer;
 }
 .Article-button:hover{
-    background-color: #7e90f6;
-    color:#121110;
+    background-color: var(--azul-hover);
+    color:var(--fondo);
     transition: all 0.5s ease;
 }
 
 .Footer{
     width: 100%;
-    background-color: #121110;
+    background-color: var(--fondo);
     padding: 1.5625rem;
 }
 
@@ -395,7 +404,7 @@ body{
     grid-template-columns: repeat(4 , 1fr);
     gap: 1.875rem;
     padding: 1.25rem;
-    border-bottom: 1px solid #9c9a99;
+    border-bottom: 1px solid var(--texto-secundario);
 
     @media (max-width: 768px){
         grid-template-columns: repeat(2 , 1fr);
@@ -414,39 +423,39 @@ body{
 .Footer-h3{
     font-size: 1.5625rem;
     font-weight: 500;
-    color: #f2f2f2;
+    color: var(--texto);
     text-transform: uppercase;
 }
 
 .Footer-p{
     font-size: .75rem;
     line-height: 1.7;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 
 }
 
 .Footer-h4{
     font-size: 1.25rem;
     font-weight: 500;
-    color: #f2f2f2;
+    color: var(--texto);
     text-transform: uppercase;
-    border-bottom: 1px solid #9c9a99;
+    border-bottom: 1px solid var(--texto-secundario);
 }
 
 .Footer-a{
     font-size: .875rem;
     font-weight: 500;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Footer-mail{
     font-size: .875rem;
     font-weight: 500;
-    color: #9c9a99;
+    color: var(--texto-secundario);
 }
 
 .Footer-span{
-    color: #f2f2f2;
+    color: var(--texto);
 }
 
 .Footer-bottom{
@@ -459,7 +468,7 @@ body{
 }
 
 .Bottom-span{
-    color: #9c9a99;
+    color: var(--texto-secundario);
     font-size: .875rem;
     text-transform: uppercase;
     letter-spacing: 1px;
