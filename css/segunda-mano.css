@@ -276,6 +276,11 @@ body{
     align-items: center;
     margin-top: 1.875rem;
 }
+@media (max-width: 768px){
+    .Article-buy{
+        margin-top: auto;
+    }
+}
 
 .Article-price{
     font-size: 1.125rem;

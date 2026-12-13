@@ -208,7 +208,11 @@ body{
 
     display: grid;
     grid-template-columns: 0.5fr 1.5fr;
-    gap: 1.875rem;   
+    gap: 1.875rem;
+
+    @media (max-width: 768px){
+        grid-template-columns: 1fr;
+    }
 }
 
 .Filters{
