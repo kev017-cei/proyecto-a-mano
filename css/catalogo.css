@@ -78,13 +78,13 @@ body{
 }
 
 .Header-input{
-    padding: 5px;
+    padding: .3125rem;
     border-radius: 1.875rem;
     font-size: 1rem;
 }
 
 .Header-button{
-    padding: 5px;
+    padding: .3125rem;
     border-radius: 1.875rem;
     background-color: #092CF2;
     color: #f2f2f2;
@@ -101,7 +101,7 @@ body{
 .Header-cart{
    background-color: #092CF2;
    color: #f2f2f2;
-   border-radius: 5px;
+   border-radius: .3125rem;
    padding: 0.625rem;
    text-transform: uppercase;
    cursor: pointer;
@@ -116,7 +116,7 @@ body{
     background-color: #353432;
     border: 1px solid #8f867e;
     color: #f2f2f2;
-    border-radius: 5px;
+    border-radius: .3125rem;
     padding: 0.625rem;
     text-transform: uppercase;
     cursor: pointer;
@@ -146,7 +146,7 @@ body{
 }
 .Header-a:hover{
     border-bottom: 2px solid #092CF2;
-    padding-bottom: 5px;  
+    padding-bottom: .3125rem;  
 }
 
 .Header-hamburguesa{
@@ -353,7 +353,7 @@ body{
     color: #9c9a99;
     border: 1px solid #8f867e;
     border-radius: .5rem;
-    padding: 5px;
+    padding: .3125rem;
     margin: .625rem 0;
 }
 

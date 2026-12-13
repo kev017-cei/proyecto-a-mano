@@ -80,13 +80,13 @@ main{
 }
 
 .Header-input{
-    padding: 5px;
+    padding: .3125rem;
     border-radius: 1.875rem;
     font-size: 1rem;
 }
 
 .Header-button{
-    padding: 5px;
+    padding: .3125rem;
     border-radius: 1.875rem;
     background-color: #092CF2;
     color: #f2f2f2;
@@ -103,7 +103,7 @@ main{
 .Header-cart{
    background-color: #092CF2;
    color: #f2f2f2;
-   border-radius: 5px;
+   border-radius: .3125rem;
    padding: 0.625rem;
    text-transform: uppercase;
    cursor: pointer;
@@ -118,7 +118,7 @@ main{
     background-color: #353432;
     border: 1px solid #8f867e;
     color: #f2f2f2;
-    border-radius: 5px;
+    border-radius: .3125rem;
     padding: 0.625rem;
     text-transform: uppercase;
     cursor: pointer;
@@ -148,7 +148,7 @@ main{
 }
 .Header-a:hover{
     border-bottom: 2px solid #092CF2;
-    padding-bottom: 5px;  
+    padding-bottom: .3125rem;  
 }
 
 .Header-hamburguesa{
@@ -329,7 +329,7 @@ main{
 .Up-grid{
     display: grid;
     grid-template-columns: repeat(2 , 1fr);
-    gap: 20px;
+    gap: 1.25rem;
 }
 @media (max-width: 480px){
     .Up-grid{
