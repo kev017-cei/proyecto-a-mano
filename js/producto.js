@@ -42,6 +42,16 @@ console.log(tracklistAudio)
 
 tracklistButton.forEach(( _ , index )=>{
     tracklistButton[index].addEventListener(`click`, ()=>{
-        tracklistAudio[index].play()
+        if (tracklistAudio[index].paused){
+            tracklistAudio.forEach(( _ , index )=>{
+                tracklistAudio[index].pause()
+                tracklistButton[index].textContent = `▶`
+            })
+            tracklistAudio[index].play()
+            tracklistButton[index].textContent = `❚❚`
+        } else {
+            tracklistAudio[index].pause()
+            tracklistButton[index].textContent = `▶`
+        }
     })
 })
