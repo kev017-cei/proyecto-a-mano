@@ -31,3 +31,17 @@ images.forEach(( _ , index )=>{
 lightboxButton.addEventListener(`click` , ()=>{
     lightbox.classList.remove(`isVisible`)
 })
+
+
+
+const tracklistButton = document.querySelectorAll(`.Tracklist-button`)
+const tracklistAudio = document.querySelectorAll(`.Tracklist-audio`)
+
+console.log(tracklistButton)
+console.log(tracklistAudio)
+
+tracklistButton.forEach(( _ , index )=>{
+    tracklistButton[index].addEventListener(`click`, ()=>{
+        tracklistAudio[index].play()
+    })
+})
