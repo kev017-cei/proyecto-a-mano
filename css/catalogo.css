@@ -417,7 +417,7 @@ body{
     left: 0;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.5 ease;
+    transition: opacity 0.5s ease;
 }
 .Lightbox.isVisible{
     opacity: 1;
