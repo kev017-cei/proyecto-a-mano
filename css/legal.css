@@ -121,7 +121,7 @@ main{
 .Header-cart:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
-    transition: all 0.5s ease;
+    transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 .Header-account{
@@ -136,7 +136,7 @@ main{
 .Header-account:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
-    transition: all 0.5s ease;
+    transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 .Header-nav{
@@ -211,7 +211,7 @@ main{
 .Container{
     width: 100%;
     min-height: 100vh;
-    background-color: ;
+    background-color: var(--fondo);
     display: grid;
     grid-template-columns: repeat(2 , 1fr);
     gap: 1.25rem;
@@ -304,7 +304,7 @@ main{
 .Panel-button:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
-    transition: all 0.5s ease;
+    transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 .Container-right{

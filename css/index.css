@@ -118,7 +118,7 @@ body{
 .Header-cart:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
-    transition: all 0.5s ease;
+    transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 .Header-account{
@@ -133,7 +133,7 @@ body{
 .Header-account:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
-    transition: all 0.5s ease;
+    transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 .Header-nav{
@@ -297,7 +297,7 @@ body{
 .Article-button:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
-    transition: all 0.5s ease;
+    transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 .Second-hand{
@@ -406,7 +406,7 @@ body{
 .Second-button:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
-    transition: all 0.5s ease;
+    transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 .Lightbox{
@@ -423,7 +423,7 @@ body{
     left: 0;
     opacity: 0;
     pointer-events: none;
-    transition: all 0.5 ease;
+    transition: opacity 0.5 ease;
 }
 .Lightbox.isVisible{
     opacity: 1;
@@ -447,7 +447,7 @@ body{
 .Lightbox-button:hover{
     background-color: var(--azul-hover);
     color: var(--fondo);
-    transition: all 0.5s ease;
+    transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 .Footer{
