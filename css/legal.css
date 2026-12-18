@@ -89,6 +89,12 @@ main{
     gap: .625rem;
 }
 
+.Header-label{
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
 .Header-input{
     padding: .3125rem;
     border-radius: 1.875rem;
