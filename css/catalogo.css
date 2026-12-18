@@ -53,7 +53,7 @@ body{
     justify-content: space-between;
     align-items: center;
     gap: 1.5625rem;
-    margin-bottom: .9375rem;
+    margin: 0 0 .9375rem;
 }
 
 .Header-logo{
@@ -155,7 +155,7 @@ body{
 }
 .Header-a:hover{
     border-bottom: 2px solid var(--color-azul);
-    padding-bottom: .3125rem;  
+    padding: 0 0 .3125rem;  
 }
 
 .Header-hamburguesa{
@@ -190,7 +190,7 @@ body{
         flex-direction: column;
         width: 100%;
         gap: .625rem;
-        margin-top: .625rem;
+        margin: .625rem 0 0;
     }
     .Header-ul.isActive{
         display: flex;
@@ -243,7 +243,7 @@ body{
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid var(--texto-secundario);
-    margin-bottom: .9375rem;
+    margin: 0 0 .9375rem;
 }
 
 .Filters-h3{
@@ -262,14 +262,14 @@ body{
 
 .Filters-section{
     border-bottom: 1px solid var(--texto-secundario);
-    margin-bottom: .9375rem;
+    margin: 0 0 .9375rem;
 }
 .Filters-h4{
     font-size: .875rem;
     font-weight: 500;
     color: var(--texto-secundario);
     text-transform: uppercase;
-    margin-bottom: .625rem;
+    margin: 0 0 .625rem;
 }
 .Filters-ul{
     line-height: 1.5rem;
@@ -381,7 +381,7 @@ body{
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: center;
-    margin-top: auto;
+    margin: auto 0 0;
 }
 
 .Article-price{

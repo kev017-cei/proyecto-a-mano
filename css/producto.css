@@ -53,7 +53,7 @@ body{
     justify-content: space-between;
     align-items: center;
     gap: 1.5625rem;
-    margin-bottom: .9375rem;
+    margin: 0 0 .9375rem;
 }
 
 .Header-logo{
@@ -155,7 +155,7 @@ body{
 }
 .Header-a:hover{
     border-bottom: 2px solid var(--color-azul);
-    padding-bottom: .3125rem;  
+    padding: 0 0 .3125rem;  
 }
 
 .Header-hamburguesa{
@@ -217,7 +217,7 @@ body{
     gap: 1.25rem;
     border-bottom: 1px solid var(--texto-secundario);
     padding: 1.5625rem;
-    margin-bottom: .9375rem;
+    margin: 0 0 .9375rem;
 }
 @media (max-width: 768px){
     .Product{
@@ -254,7 +254,7 @@ body{
     flex-flow: row nowrap;
     align-items: center;
     gap: 1.875rem;
-    }
+}
 
 .Price{
     font-size: 1.5625rem;
@@ -277,7 +277,7 @@ body{
     display: flex;
     flex-flow: row nowrap;
     gap: .625rem;
-    margin-bottom: 1.5625rem;
+    margin: 0 0 1.5625rem;
 }
 
 .Product-button{
@@ -302,7 +302,7 @@ body{
 }
 
 .Product-p{
-    margin-bottom: .9375rem;
+    margin: 0 0 .9375rem;
 }
 
 .Tracklist{
@@ -315,7 +315,7 @@ body{
     font-weight: 900;
     color: var(--texto);
     text-transform: uppercase;
-    margin-bottom: .625rem;
+    margin: 0 0 .625rem;
 }
 
 .Tracklist-container{
@@ -342,7 +342,7 @@ body{
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid var(--texto-secundario);
-    margin-bottom: .625rem;
+    margin: 0 0 .625rem;
 }
 
 .Tracklist-h3{
@@ -394,7 +394,7 @@ body{
 .Tracklist-duration{
     font-size: .875rem;
     color: var(--texto-secundario);
-    margin-left: auto;
+    margin: 0 0 0 auto;
 }
 
 .Related{
@@ -460,22 +460,22 @@ body{
 }
 
 .Related-sello{
-    font-size: .875rem;
+   font-size: .875rem;
    color: var(--texto-secundario);
    text-transform: uppercase;
    border-bottom: 1px solid var(--texto-secundario);
 }
 
 .Related-buy{
-    display: flex;
-    flex-flow: row nowrap;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 2.5rem;
+   display: flex;
+   flex-flow: row nowrap;
+   justify-content: space-between;
+   align-items: center;
+   margin-top: 2.5rem;
 }
 @media (max-width: 768px){
     .Related-buy{
-        margin-top: auto;
+        margin: auto 0 0;
         gap: 1.25rem;
     }
 }
