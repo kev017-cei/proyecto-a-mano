@@ -231,7 +231,7 @@ body{
     }
 }
 
-.Product-img{
+.Product-box{
     cursor: pointer;
 }
 
@@ -441,7 +441,7 @@ body{
     gap: 1.25rem;
 }
 
-.Related-img{
+.Related-box{
     cursor: pointer;
 }
 

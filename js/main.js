@@ -15,7 +15,7 @@ if (headerHamburguesa && headerUl){
 }
 
 
-const images = document.querySelectorAll(`.Article-img, .Second-img`)
+const images = document.querySelectorAll(`.Article-img, .Second-img, .Product-img, .Related-img`)
 const lightbox = document.querySelector(`.Lightbox`)
 const lightboxButton = document.querySelector(`.Lightbox-button`)
 const lightboxImage = document.querySelector(`.Lightbox-img`)
