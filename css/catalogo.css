@@ -1,42 +1,59 @@
+
+/* VARIABLES GLOBALES Y CONFIGURACIÓN */
 :root{
+    /* Configuración general */
     font-size: 100%;
     font-family: system-ui;
     scroll-behavior: smooth;
 
+    /* Colores de fondo */
     --fondo: #121110;
     --fondo-secundario: #282726;
     --fondo-discos: #353432;
+    /* Colores de texto */
     --texto: #f2f2f2;
     --texto-secundario: #9c9a99;
+    /* Colores de botones y decorativos */
     --color-azul: #092CF2;
+    /* Colores de interacción */
     --azul-hover: #7e90f6;
+    /* Colores decorativos */
     --lineas-separacion: #8f867e;
 }
+
+/* RESET CSS */
 *{
     margin: 0;
     border: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
+/* Imágenes */
 img{
     display: block;
     max-width: 100%;
-    }
+}
+/* Tipografía general */
 h1 , h2 , h3 , h4 , h5 , h6 , p , a , strong , em , mark{
     font: inherit;
     color: inherit;
 }
+/* Enlaces */
 a{
     color: inherit;
     text-decoration: none;
 }
+/* Listas */
+li{list-style: none;
+}
 
-li{list-style: none;}
-
+/* Configuración del body */
 body{
     font-family: 'Roboto', sans-serif;
 }
 
+/* Header - Encabezado de la página */
 .Header{
     width: 100%;
     min-height: 6.25rem;
@@ -47,6 +64,7 @@ body{
     
 }
 
+/* Logotipo y nombre de la marca */
 .Header-top{
     display: flex;
     flex-flow: row nowrap;
@@ -74,6 +92,7 @@ body{
     color: var(--texto-secundario);
 }
 
+/* Barra de búsqueda */
 .Header-search{
     display: flex;
     align-items: center;
@@ -107,6 +126,7 @@ body{
     cursor: pointer;
 }
 
+/* Acceso a cesta y cuenta de usuario */
 .Header-actions{
     display: flex;
     align-items: center;
@@ -121,6 +141,7 @@ body{
    text-transform: uppercase;
    cursor: pointer;
 }
+/* Estado de interacción */
 .Header-cart:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
@@ -136,18 +157,21 @@ body{
     text-transform: uppercase;
     cursor: pointer;
 }
+/* Estado de interacción */
 .Header-account:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
     transition: background-color 0.5s ease, color 0.5s ease;
 }
 
+/* Menú de navegación principal */
 .Header-nav{
     width: 100%;
     display: flex;
     flex-flow: row nowrap;
 }
 
+/* Enlaces de navegación */
 .Header-ul{
     width: 100%;
     display: flex;
@@ -159,15 +183,19 @@ body{
 .Header-a{
     color: var(--texto);
 }
+
+/* Estado de interacción */
 .Header-a:hover{
     border-bottom: 2px solid var(--color-azul);
     padding: 0 0 .3125rem;  
 }
 
+/* Menú de hamburguesa */
 .Header-hamburguesa{
     color: var(--texto);
     display: none;
 }
+/* Responsive - Header */
 @media (max-width: 768px){
     .Header-top{
         display: flex;
@@ -198,9 +226,11 @@ body{
         gap: .625rem;
         margin: .625rem 0 0;
     }
+    /* Estado activo del menú */
     .Header-ul.isActive{
         display: flex;
     }
+    /* Botón hamburguesa */
     .Header-hamburguesa{
         display: block;
         color: var(--texto);
@@ -211,6 +241,7 @@ body{
     }
 }
 
+/* Título de la sección */
 .Main-h2{
     width: 100%;
     color: var(--texto);
@@ -221,6 +252,7 @@ body{
     background-color: var(--fondo);
 }
 
+/* Contenedor principal del catálogo */
 .Container{
     width: 100%;
     min-height: 100vh;
@@ -231,11 +263,13 @@ body{
     grid-template-columns: 0.5fr 1.5fr;
     gap: 1.875rem;
 
+    /* Responsive del contenedor principal */
     @media (max-width: 768px){
         grid-template-columns: 1fr;
     }
 }
 
+/* Panel lateral de filtros */
 .Filters{
     height: fit-content;
     background-color: var(--fondo-discos);
@@ -243,6 +277,7 @@ body{
     padding: .9375rem;
 }
 
+/* Encabezado del panel de filtros */
 .Filters-header{
     display: flex;
     flex-flow: row nowrap;
@@ -266,6 +301,7 @@ body{
     text-decoration: underline;
 }
 
+/* Secciones del panel de filtros */
 .Filters-section{
     border-bottom: 1px solid var(--texto-secundario);
     margin: 0 0 .9375rem;
@@ -299,6 +335,8 @@ body{
     margin: .3125rem;
     cursor: pointer;
 }
+
+/* Estado de interacción */
 .Filters-button:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
@@ -317,22 +355,26 @@ body{
     margin: .9375rem 0;
     cursor: pointer;
 }
+
+/* Estado de interacción */
 .Filters-apply:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
     transition: background-color 0.5s ease, color 0.5s ease;
 }
 
+/* Listado de discos */
 .Discos{
     display: grid;
     grid-template-columns: repeat(3 , 1fr);
     gap: 1.5625rem;
 
-    @media (max-width: 768px){
-    grid-template-columns: repeat(2 , 1fr);
+   /* Responsive del listado de discos */
+   @media (max-width: 768px){
+   grid-template-columns: repeat(2 , 1fr);
    }
    @media (max-width: 480px){
-    grid-template-columns: repeat(1 , 1fr);
+   grid-template-columns: repeat(1 , 1fr);
    }
 }
 
@@ -403,12 +445,14 @@ body{
     border-radius: .5rem;
     cursor: pointer;
 }
+/* Estado de interacción */
 .Article-button:hover{
     background-color: var(--azul-hover);
     color:var(--fondo);
     transition: background-color 0.5s ease, color 0.5s ease;
 }
 
+/* Lightbox para visualización ampliada de imágenes */
 .Lightbox{
     width: 100%;
     height: 100%;
@@ -426,6 +470,7 @@ body{
     pointer-events: none;
     transition: opacity 0.5s ease;
 }
+/* Estado activo del lightbox */
 .Lightbox.isVisible{
     opacity: 1;
     pointer-events: auto;
@@ -445,18 +490,21 @@ body{
     color: var(--texto);
     font-size: .9375rem;
 }
+/* Estado de interacción */
 .Lightbox-button:hover{
     background-color: var(--azul-hover);
     color: var(--fondo);
     transition: background-color 0.5s ease, color 0.5s ease;
 }
 
+/* Pie de página */
 .Footer{
     width: 100%;
     background-color: var(--fondo);
     padding: 1.5625rem;
 }
 
+/* Contenedor principal del pie de página */
 .Footer-container{
     display: grid;
     grid-template-columns: repeat(4 , 1fr);
@@ -464,6 +512,7 @@ body{
     padding: 1.25rem;
     border-bottom: 1px solid var(--texto-secundario);
 
+    /* Responsive - Contenedor principal de pie de página */
     @media (max-width: 768px){
         grid-template-columns: repeat(2 , 1fr);
     }
@@ -472,6 +521,7 @@ body{
     }
 }
 
+/* Secciones de información del pie de página */
 .Footer-article{
     display: flex;
     flex-flow: column wrap;
@@ -516,6 +566,7 @@ body{
     color: var(--texto);
 }
 
+/* Parte inferior del pie de página */
 .Footer-bottom{
     padding: 1.25rem;
     display: flex;
