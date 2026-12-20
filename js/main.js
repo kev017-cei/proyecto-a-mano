@@ -32,10 +32,11 @@ const lightbox = document.querySelector(`.Lightbox`)
 const lightboxButton = document.querySelector(`.Lightbox-button`)
 const lightboxImage = document.querySelector(`.Lightbox-img`)
 
-// Función para mostrar una imagen ampliada en el lightbox
+// Función para mostrar una imagen ampliada en el lightbox y mostrar su texto alternativo original
 const handleImageClick = (image) =>{
     lightbox.classList.add(`isVisible`)
     lightboxImage.src = image.src
+    lightboxImage.alt = image.alt
 }
 
 // Función para cerrar el lightbox
