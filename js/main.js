@@ -52,6 +52,13 @@ if (lightbox && lightboxButton && lightboxImage){
 
     // Añadimos el evento para cerrar el lightbox
     lightboxButton.addEventListener(`click`, handleLightboxClose)
+
+    // Cerrar lightbox pulsando la tecla Escape
+    document.addEventListener(`keydown`, (event) =>{
+        if (event.key === `Escape` && lightbox.classList.contains(`isVisible`)){
+            handleLightboxClose()
+        }
+    })
 }
 
 })()
